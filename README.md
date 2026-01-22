@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi 👋 I'm Rutuja  
 
-<!--
-**rutujaMistary/rutujaMistary** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Student | 💻 Aspiring Software Developer  
 
-Here are some ideas to get you started:
+### 👩‍💻 About Me
+- Interested in Full Stack Development & Software Engineering  
+- Worked on MERN Stack projects as well as Full Stack Java based projects.  
+- Passionate about learning new technologies  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills
+- Languages: C,C++,Java, JavaScript  
+- Frontend: HTML, CSS, React  
+- Backend: Java,SpringBoot,Hibernate,Node.js, Express  
+- Database: MySql,MongoDB  
+
+### 📌 Projects
+- Visiting Pass Creation & In-Out Time Tracking System (MERN Stack)  
+- Skillmet – Peer-to-Peer Learning Platform
+- Library Management System
+- Spring MVC CRUD Operations Project 
+
+### 📫 Contact
+- Email: rutuja10mistry@gmail.com  
+- LinkedIn: www.linkedin.com/in/rutuja-mistary-4863b4338
